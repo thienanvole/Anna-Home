@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Details - Anna Home</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">Anna Home</div>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="products.html">Products</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="language-switcher">
+                <button class="lang-btn active" data-lang="en">EN</button>
+                <button class="lang-btn" data-lang="vi">VI</button>
+            </div>
+        </div>
+    </nav>
+
+    <section class="product-detail-section">
+        <div class="container">
+            <a href="products.html" class="back-link" data-i18n="detail.back">Back to Products</a>
+
+            <div id="product-detail" class="product-detail-container">
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Anna Home. All rights reserved.</p>
+            <p data-i18n="footer.text">Bringing cozy Korean style to your home</p>
+        </div>
+    </footer>
+
+    <script src="i18n.js"></script>
+    <script src="products-data.js"></script>
+    <script src="product-detail.js"></script>
+</body>
+</html>
