@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Anna Home</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">Anna Home</div>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="about.html" class="active">About</a>
+                <a href="products.html">Products</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="language-switcher">
+                <button class="lang-btn active" data-lang="en">EN</button>
+                <button class="lang-btn" data-lang="vi">VI</button>
+            </div>
+        </div>
+    </nav>
+
+    <section class="about-section">
+        <div class="container">
+            <h1 data-i18n="about.title">About Anna Home</h1>
+            
+            <div class="about-content">
+                <h2 data-i18n="about.story_title">Our Story</h2>
+                <p data-i18n="about.story_para1">Anna Home was born from a passion for creating beautiful, functional spaces that bring comfort and joy to everyday life. Founded in 2020, our journey began with a simple belief: that everyone deserves a home that feels like a sanctuary.</p>
+                <p data-i18n="about.story_para2">Inspired by Korean design philosophy—which emphasizes harmony, simplicity, and the beauty of everyday objects—we set out to curate a collection of furnishings that embody these principles while maintaining modern aesthetics.</p>
+
+                <h2 data-i18n="about.mission_title">Our Mission</h2>
+                <p data-i18n="about.mission_text">We are committed to providing high-quality, sustainably sourced furniture and home décor that transforms spaces into cozy havens. We believe that good design should be accessible, affordable, and environmentally responsible. Every piece we offer is carefully selected to ensure it meets our standards for quality, beauty, and functionality.</p>
+
+                <h2 data-i18n="about.values_title">Our Values</h2>
+                <div class="values-grid">
+                    <div class="value-card">
+                        <h3 data-i18n="about.value1_title">Simplicity</h3>
+                        <p data-i18n="about.value1_text">We believe in the power of minimalist design that doesn't overwhelm but instead creates peaceful, organized spaces.</p>
+                    </div>
+                    <div class="value-card">
+                        <h3 data-i18n="about.value2_title">Quality</h3>
+                        <p data-i18n="about.value2_text">Every item is carefully chosen for its durability, craftsmanship, and ability to stand the test of time.</p>
+                    </div>
+                    <div class="value-card">
+                        <h3 data-i18n="about.value3_title">Sustainability</h3>
+                        <p data-i18n="about.value3_text">We partner with suppliers who share our commitment to environmental responsibility and ethical practices.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Anna Home. All rights reserved.</p>
+            <p data-i18n="footer.text">Bringing cozy Korean style to your home</p>
+        </div>
+    </footer>
+
+    <script src="i18n.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
