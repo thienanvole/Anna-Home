@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anna Home - Cozy Korean Style Furnishings</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">Anna Home</div>
+            <div class="nav-links">
+                <a href="index.html" class="active">Home</a>
+                <a href="about.html">About</a>
+                <a href="products.html">Products</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="language-switcher">
+                <button class="lang-btn active" data-lang="en">EN</button>
+                <button class="lang-btn" data-lang="vi">VI</button>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <h1 data-i18n="home.title">Welcome to Anna Home</h1>
+            <p data-i18n="home.subtitle">Discover cozy Korean-inspired furnishings for your perfect home</p>
+            <a href="products.html" class="btn btn-primary" data-i18n="home.cta">Explore Our Products</a>
+        </div>
+    </header>
+
+    <section class="intro-section">
+        <div class="container">
+            <h2 data-i18n="home.about_title">About Our Style</h2>
+            <div class="intro-grid">
+                <div class="intro-card">
+                    <h3 data-i18n="home.card1_title">Korean Minimalism</h3>
+                    <p data-i18n="home.card1_text">Inspired by Korean design principles, we focus on simplicity, functionality, and natural beauty.</p>
+                </div>
+                <div class="intro-card">
+                    <h3 data-i18n="home.card2_title">Cozy Comfort</h3>
+                    <p data-i18n="home.card2_text">Every piece is designed to create warm, inviting spaces where you can truly relax and feel at home.</p>
+                </div>
+                <div class="intro-card">
+                    <h3 data-i18n="home.card3_title">Quality Craftsmanship</h3>
+                    <p data-i18n="home.card3_text">We select only the finest materials and sustainable sources to ensure longevity and beauty.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="featured-section">
+        <div class="container">
+            <h2 data-i18n="home.featured_title">Featured Products</h2>
+            <div class="products-grid">
+                <div class="product-card">
+                    <img src="images/tea-table.jpg" alt="Minimalist Tea Table" class="product-img">
+                    <h3>Minimalist Tea Table</h3>
+                    <p class="price">500,000 VND / $20 USD</p>
+                    <a href="product-detail.html?id=1" class="btn btn-secondary" data-i18n="home.view_details">View Details</a>
+                </div>
+                <div class="product-card">
+                    <img src="images/sofa.jpg" alt="Cozy Linen Sofa" class="product-img">
+                    <h3>Cozy Linen Sofa</h3>
+                    <p class="price">2,500,000 VND / $100 USD</p>
+                    <a href="product-detail.html?id=2" class="btn btn-secondary" data-i18n="home.view_details">View Details</a>
+                </div>
+                <div class="product-card">
+                    <img src="images/bed.jpg" alt="Comfortable Platform Bed" class="product-img">
+                    <h3>Comfortable Platform Bed</h3>
+                    <p class="price">3,000,000 VND / $120 USD</p>
+                    <a href="product-detail.html?id=3" class="btn btn-secondary" data-i18n="home.view_details">View Details</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Anna Home. All rights reserved.</p>
+            <p data-i18n="footer.text">Bringing cozy Korean style to your home</p>
+        </div>
+    </footer>
+
+    <script src="i18n.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
